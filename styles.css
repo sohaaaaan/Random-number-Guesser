@@ -1,0 +1,79 @@
+body{
+    margin-top: 5em;
+    text-align: center;
+    background-color: #1a1c20;
+    color: #eeeff1;
+    font-family: 'Press Start 2P';
+}
+
+#welcome{
+    font-size: 3em;
+}
+
+#myNumLb{
+    font-size: 2em;
+}
+
+#myNum{
+    margin-top: 1.5em;
+    height: 50px;
+    width: 200px;
+    font-size: 1.5em;
+    border: 1px solid #eeeff1;
+    background-color: #1a1c20;
+    padding: 5px 0px;
+    text-align: center;
+    color: #eeeff1;
+    border-radius: 5px;
+    font-family: 'Press Start 2P';
+}
+
+#mySubmit{
+    margin-top: 1em;
+    margin-bottom: 1.8em;
+
+    font-size: 1em;
+    border: none;
+    padding: 15px 10px;
+    border-radius: 5px;
+    font-family: 'Press Start 2P';
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+#mySubmit:hover{
+    background-color: #1a1c20;
+    border: 1px solid #eeeff1;
+    color: #eeeff1;
+}
+
+#myDisplay{
+    font-size: 1.1em;
+}
+
+
+.wavy-text span {
+  display: inline-block;
+  animation: wave 1.5s ease-in-out infinite;
+}
+
+.wavy-text span:nth-child(odd) {
+  animation-delay: 0s;
+}
+
+.wavy-text span:nth-child(even) {
+  animation-delay: 0.2s;
+}
+
+@keyframes wave {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.wavy-text{
+  font-size: 1.2em;
+}
